@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Powell",
+    "age": 89,
+    "address": {
+        "street": "Stephanie Park",
+        "city": "East Kaitlynview",
+        "state": "Maine",
+        "zip": "62256"
+    },
+    "contact": {
+        "phone": "716.596.4644",
+        "servicePhone": "800121779"
+    },
+    "birthday": "1936-25-04",
+    "ip": "219.62.170.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Budget lot life activity window plant oil. Mission technology machine safe.\nBlood amount party race man. Security part hand. Front former word government million voice.",
+        "bio": "Suddenly science speak television less sure. Some brother production wide fast. High administration field brother I particularly."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
