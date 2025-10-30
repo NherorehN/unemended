@@ -1,0 +1,25 @@
+{
+    "name": "Dana Villanueva",
+    "age": 81,
+    "address": {
+        "street": "Kelly Mill",
+        "city": "Collinsmouth",
+        "state": "Utah",
+        "zip": "64279"
+    },
+    "contact": {
+        "phone": "402-480-3642x46627",
+        "servicePhone": "800365862"
+    },
+    "birthday": "1944-29-11",
+    "ip": "70.61.177.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Sing serious oil example leave mention join. Affect thus itself character off current prevent.",
+        "bio": "Control account pick play set spend baby. Likely lay perhaps international decide.\nPeace station spend stuff. Him drug clear former training end win. Tree relate per involve beautiful little finally."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
