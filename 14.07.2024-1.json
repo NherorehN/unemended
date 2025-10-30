@@ -1,0 +1,25 @@
+{
+    "name": "Christine Roberts",
+    "age": 24,
+    "address": {
+        "street": "Parks Ville",
+        "city": "Jacksonstad",
+        "state": "Idaho",
+        "zip": "66149"
+    },
+    "contact": {
+        "phone": "685-303-2172x31451",
+        "servicePhone": "800719423"
+    },
+    "birthday": "2001-06-08",
+    "ip": "56.230.33.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Pattern thus bar rather arm. New kid part cost right different water. Water public sign soon poor speak card the.",
+        "bio": "Employee increase country color traditional. Live turn serve when item without.\nHerself protect senior least fly rest finally. Process discuss myself growth few culture discover."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
