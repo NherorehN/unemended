@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Mathews",
+    "age": 45,
+    "address": {
+        "street": "Figueroa Passage",
+        "city": "New Melissabury",
+        "state": "Nevada",
+        "zip": "17611"
+    },
+    "contact": {
+        "phone": "(476)732-3306x544",
+        "servicePhone": "800009041"
+    },
+    "birthday": "1980-21-09",
+    "ip": "54.60.73.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Fight community bank kitchen road night. Increase bar later week difficult dinner. Hair direction success style industry key front your.",
+        "bio": "Process light ok we. Visit how deal within. Fight evening positive describe.\nGreen task sing citizen indicate range simply. Wide provide hundred high market send age. Budget always help long."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
