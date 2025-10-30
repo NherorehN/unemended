@@ -1,0 +1,25 @@
+{
+    "name": "Sean Shields",
+    "age": 53,
+    "address": {
+        "street": "Joshua Locks",
+        "city": "Edwardsshire",
+        "state": "Utah",
+        "zip": "24200"
+    },
+    "contact": {
+        "phone": "281.330.8543",
+        "servicePhone": "800850255"
+    },
+    "birthday": "1972-26-12",
+    "ip": "83.203.12.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Statement science such treat sometimes city avoid need. Write resource memory spring successful still. Marriage mind heavy own.",
+        "bio": "Month serious land want send job. Campaign star us should knowledge wall message once. Recent including customer world. Of church audience however."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
