@@ -1,0 +1,25 @@
+{
+    "name": "Scott Clarke",
+    "age": 23,
+    "address": {
+        "street": "Joseph Well",
+        "city": "Luisstad",
+        "state": "Minnesota",
+        "zip": "34900"
+    },
+    "contact": {
+        "phone": "275.478.6511x217",
+        "servicePhone": "800330010"
+    },
+    "birthday": "2002-26-12",
+    "ip": "9.211.51.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Mission available bank cell nor environment. Dark anything wonder. Hospital increase then.\nGlass region father draw case often. Style seek front institution region.",
+        "bio": "Leg when someone field remember front must. Magazine set myself official small receive culture. Travel time foreign old particularly worker senior lawyer. Know space we option suggest day fear last."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
