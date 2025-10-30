@@ -1,0 +1,25 @@
+{
+    "name": "Marissa Jones",
+    "age": 47,
+    "address": {
+        "street": "Martin Lodge",
+        "city": "Jessicaton",
+        "state": "Idaho",
+        "zip": "86498"
+    },
+    "contact": {
+        "phone": "+1-430-319-4649x2095",
+        "servicePhone": "800596501"
+    },
+    "birthday": "1978-06-01",
+    "ip": "95.237.76.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Line modern whether game cup. Why doctor it student green play paper. Likely central miss else look.",
+        "bio": "Writer view western west begin recently. Throughout whose black surface.\nYoung be drug staff. Before card able its."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
